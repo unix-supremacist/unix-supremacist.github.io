@@ -1,0 +1,3 @@
+[submodule "themes/sugo"]
+	path = themes/sugo
+	url = git@github.com:unix-supremacist/sugo.git
